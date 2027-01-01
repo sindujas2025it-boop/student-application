@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details - Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>Student Portal</h2>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="add-student.html">Add Student</a>
+        <a class="active" href="student-details.html">Student Details</a>
+        <button onclick="logout()">Logout</button>
+    </aside>
+
+    <main class="content">
+        <h1>Student Details</h1>
+        <p>View and manage registered students.</p>
+
+        <a class="add-link" href="add-student.html">+ Add New Student</a>
+
+        <input type="text" id="searchStudent"
+            placeholder="Search by name or register number">
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Register No.</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Year</th>
+                        <th>Phone</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTableBody"></tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage">No student records available.</p>
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="app">
+    <aside class="sidebar">
+        <h2>Student Portal</h2>
+        <a href="#home">Dashboard</a>
+        <a href="add-student.html">Add Student</a>
+        <a href="student-details.html">Student Details</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#marks">Marks</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#assignments">Assignments</a>
+        <a href="#exams">Examinations</a>
+        <a href="#leaves">Leave Management</a>
+        <a href="#reports">Reports</a>
+        <button onclick="logout()">Logout</button>
+    </aside>
+
+
+<main class="main-content">
+<section id="home">
+<h1>Student Management Dashboard</h1>
+<p>Manage student academic and daily activities.</p>
+
+<div class="dashboard-cards">
+<div class="dashboard-card">
+<h3>Total Students</h3>
+<p id="totalStudents">0</p>
+</div>
+<div class="dashboard-card">
+<h3>Attendance Records</h3>
+<p id="totalAttendance">0</p>
+</div>
+<div class="dashboard-card">
+<h3>Marks Records</h3>
+<p id="totalMarks">0</p>
+</div>
+<div class="dashboard-card">
+<h3>Assignments</h3>
+<p id="totalAssignments">0</p>
+</div>
+</div>
+</section>
+
+<section id="attendance" class="module">
+<h2>Attendance Management</h2>
+<form id="attendanceForm">
+<input id="attendanceReg" placeholder="Register number" required>
+<input id="attendanceDate" type="date" required>
+<select id="attendanceStatus" required>
+<option value="">Select status</option>
+<option>Present</option>
+<option>Absent</option>
+<option>On Leave</option>
+</select>
+<button type="submit">Save Attendance</button>
+</form>
+<div id="attendanceTable"></div>
+</section>
+
+<section id="marks" class="module">
+<h2>Marks Management</h2>
+<form id="marksForm">
+<input id="marksReg" placeholder="Register number" required>
+<input id="marksSubject" placeholder="Subject name" required>
+<input id="marksValue" type="number" min="0" max="100"
+                       placeholder="Marks (out of 100)" required>
+<input id="marksExam" placeholder="Exam name" required>
+<button type="submit">Save Marks</button>
+</form>
+<div id="marksTable"></div>
+</section>
+
+<section id="timetable" class="module">
+<h2>Timetable Management</h2>
+<form id="timetableForm">
+<select id="timetableDay" required>
+<option value="">Select day</option>
+<option>Monday</option>
+<option>Tuesday</option>
+<option>Wednesday</option>
+<option>Thursday</option>
+<option>Friday</option>
+<option>Saturday</option>
+</select>
+<input id="timetableTime" placeholder="Time (e.g. 9:00 - 10:00)" required>
+<input id="timetableSubject" placeholder="Subject" required>
+<input id="timetableRoom" placeholder="Room / Hall">
+<button type="submit">Add Timetable Entry</button>
+</form>
+<div id="timetableTable"></div>
+</section>
+
+<section id="assignments" class="module">
+<h2>Assignment Management</h2>
+<form id="assignmentForm">
+<input id="assignmentTitle" placeholder="Assignment title" required>
+<input id="assignmentSubject" placeholder="Subject" required>
+<input id="assignmentDue" type="date" required>
+<select id="assignmentStatus">
+<option>Pending</option>
+<option>Submitted</option>
+</select>
+<button type="submit">Add Assignment</button>
+</form>
+<div id="assignmentTable"></div>
+</section>
+
+<section id="exams" class="module">
+<h2>Examination Management</h2>
+<form id="examForm">
+<input id="examName" placeholder="Exam name" required>
+<input id="examSubject" placeholder="Subject" required>
+<input id="examDate" type="date" required>
+<input id="examRoom" placeholder="Exam hall">
+<button type="submit">Add Exam</button>
+</form>
+<div id="examTable"></div>
+</section>
+
+<section id="leaves" class="module">
+<h2>Leave Management</h2>
+<form id="leaveForm">
+<input id="leaveReg" placeholder="Register number" required>
+<input id="leaveFrom" type="date" required>
+<input id="leaveTo" type="date" required>
+<input id="leaveReason" placeholder="Reason for leave" required>
+<select id="leaveStatus">
+<option>Pending</option>
+<option>Approved</option>
+<option>Rejected</option>
+</select>
+<button type="submit">Submit Leave</button>
+</form>
+<div id="leaveTable"></div>
+</section>
+
+<section id="reports" class="module">
+<h2>Reports</h2>
+<p>View the number of records saved in each module.</p>
+<div id="reportContent"></div>
+<button type="button" onclick="exportReport()">Export Report as CSV</button>
+</section>
+</main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
+```

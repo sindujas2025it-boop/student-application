@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>Student Portal</h2>
+        <a class="active" href="dashboard.html">Dashboard</a>
+        <a href="add-student.html">Add Student</a>
+        <a href="student-details.html">Student Details</a>
+        <button onclick="logout()">Logout</button>
+    </aside>
+
+    <main class="content">
+        <h1>Dashboard</h1>
+        <p>Welcome to Student Application Management System.</p>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <h1 id="totalStudents">0</h1>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Departments</h3>
+                <h1 id="totalDepartments">0</h1>
+            </div>
+        </div>
+
+        <h2>Recently Added Students</h2>
+        <div id="recentStudents"></div>
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

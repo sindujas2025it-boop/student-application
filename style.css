@@ -1,0 +1,178 @@
+/* Dashboard layout */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #17233c;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 230px;
+    background: #101d3a;
+    color: white;
+    padding: 25px 15px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    font-size: 21px;
+    margin: 0 0 25px;
+}
+
+.sidebar a,
+.sidebar button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    background: transparent;
+    text-decoration: none;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.sidebar a:hover,
+.sidebar button:hover {
+    background: #263d68;
+}
+
+.main-content {
+    margin-left: 230px;
+    padding: 35px;
+    width: calc(100% - 230px);
+}
+
+.main-content h1 {
+    color: #14264b;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.dashboard-card h3 {
+    font-size: 15px;
+    color: #65728a;
+}
+
+.dashboard-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #183b70;
+    margin-bottom: 0;
+}
+
+.module {
+    background: white;
+    margin-top: 35px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000010;
+    scroll-margin-top: 20px;
+}
+
+.module h2 {
+    color: #183b70;
+    margin-top: 0;
+}
+
+.module form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.module input,
+.module select {
+    flex: 1 1 180px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccd4e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.module button {
+    padding: 12px 18px;
+    background: #183b70;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.module button:hover {
+    background: #285796;
+}
+
+.module table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.module th,
+.module td {
+    border: 1px solid #e0e5ed;
+    padding: 11px;
+    text-align: left;
+}
+
+.module th {
+    background: #eaf0fa;
+    color: #183b70;
+}
+
+.module td button {
+    padding: 7px 10px;
+    margin: 2px;
+}
+
+@media (max-width: 750px) {
+    .app {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        bottom: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 18px;
+    }
+}
